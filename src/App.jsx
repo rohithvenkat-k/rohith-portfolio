@@ -45,15 +45,14 @@ function App() {
         <div className="home-content">
           <h3>Hello, I'm Rohith</h3>
            <img
-          src="/profile.jpg"
-          alt="Rohith Profile"
-          className="profile-image"
-          />
-
+  src={`${import.meta.env.BASE_URL}profile.jpg`}
+  alt="Rohith Profile"
+  className="profile-image"
+/>
           <h1>Rohith</h1>
 
 
-          
+
           <h2>Aspiring Software Developer</h2>
 
           
