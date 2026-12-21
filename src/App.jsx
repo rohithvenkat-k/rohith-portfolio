@@ -171,13 +171,11 @@ function App() {
 
         <h1>Contact Me</h1>
 
-        <p>
-          Feel free to contact me for collaboration,
-          learning opportunities and project discussions.
-        </p>
+        
 
         <div className="contact-details">
-          <p>Email: your-email@example.com</p>
+          <p>Phone:9876543210</p>
+          <p>Email:25011CSEAI0170@aiml.suh.edu.in</p>
           <p>Location: Hyderabad, India</p>
         </div>
 
