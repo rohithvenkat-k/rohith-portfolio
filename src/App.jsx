@@ -182,7 +182,7 @@ function App() {
         <div className="social-links">
 
           <a
-            href="https://www.linkedin.com/in/YOUR-LINKEDIN-USERNAME/"
+            href="https://www.linkedin.com/in/rohith-venkat-koduru-339796383/"
             target="_blank"
             rel="noopener noreferrer"
             className="social-btn linkedin"
@@ -191,7 +191,7 @@ function App() {
           </a>
 
           <a
-            href="https://github.com/YOUR-GITHUB-USERNAME"
+            href="https://github.com/rohithvenkat-k"
             target="_blank"
             rel="noopener noreferrer"
             className="social-btn github"
@@ -204,7 +204,7 @@ function App() {
 
       {/* Footer */}
       <footer>
-        <p>© 2026 Rohith. All Rights Reserved.</p>
+        <p>© 2026 Rohith Venkat K All Rights Reserved.</p>
       </footer>
 
     </div>
